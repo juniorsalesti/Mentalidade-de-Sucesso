@@ -1,0 +1,6 @@
+{
+  "name": "Mentalidade de Sucesso",
+  "description": "Landing page premium, moderna e minimalista de alta conversão para o produto digital Mentalidade de Sucesso.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -31,6 +31,7 @@ export default function App() {
   const [showStickyBar, setShowStickyBar] = useState(false);
 
   useEffect(() => {
+    document.title = "Mentalidade de Sucesso";
     const handleScroll = () => {
       if (window.scrollY > 500) {
         setShowStickyBar(true);
